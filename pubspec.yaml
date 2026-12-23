@@ -1,0 +1,68 @@
+name: climeo
+description: "Climeo — A feature-first Flutter weather app with Cupertino theme, Bloc, GoRouter, Dio, get_it, and freezed."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State management
+  bloc: ^8.1.0
+  flutter_bloc: ^8.1.0
+
+  # Navigation
+  go_router: ^14.0.0
+
+  # Networking
+  dio: ^5.5.0
+
+  # Dependency injection
+  get_it: ^8.0.0
+
+  # Local persistence
+  shared_preferences: ^2.2.0
+
+  # Responsive screen utils
+  flutter_screenutil: ^5.9.0
+
+  # SVG icons (HugeIcons)
+  flutter_svg: ^2.0.9
+
+  # Immutable models & JSON serialization
+  freezed_annotation: ^2.4.0
+  json_annotation: ^4.8.0
+  hugeicons: ^4.5.0
+  geolocator: ^14.2.0
+  geocoding: ^5.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  mocktail: ^1.0.0
+
+  # Code generation
+  build_runner: ^2.4.0
+  freezed: ^2.4.7
+  json_serializable: ^6.6.2
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path_android: "assets/images/logo.png"
+  image_path_ios: "assets/images/app_icon.png"
+  remove_alpha_ios: true
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/logo.png"
